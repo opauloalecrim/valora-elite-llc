@@ -20,7 +20,7 @@ export function Nav() {
       </nav>
       <a
         href="#diagnostic"
-        className="text-[11px] tracking-[0.22em] uppercase text-foreground/90 hover:text-foreground border-b border-foreground/30 hover:border-foreground pb-1 transition-all duration-500"
+        className="text-[11px] tracking-[0.22em] uppercase text-foreground/90 hover:text-foreground backdrop-blur-md bg-background/30 px-5 py-2 rounded-full border border-foreground/10 hover:border-foreground/30 transition-all duration-500"
       >
         Aplicar
       </a>
