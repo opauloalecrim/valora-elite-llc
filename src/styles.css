@@ -62,10 +62,17 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
+  --radius: 0.125rem;
+
+  /* Valora Palette */
+  --valora-black: oklch(0.18 0.012 155);     /* #07110D */
+  --valora-deep: oklch(0.23 0.014 155);      /* #0D1B15 */
+  --valora-bone: oklch(0.965 0.005 90);      /* #F5F3EE */
+  --valora-ash: oklch(0.72 0.004 120);       /* #A8AAA5 */
+
+  --background: var(--valora-black);
+  --foreground: var(--valora-bone);
+  --card: var(--valora-deep);
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.129 0.042 264.695);
