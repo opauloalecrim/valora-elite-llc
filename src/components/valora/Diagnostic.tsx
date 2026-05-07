@@ -40,48 +40,28 @@ export function Diagnostic() {
         </div>
 
         <Reveal delay={0.2} className="md:col-span-7">
-          {sent ? (
-            <div className="border border-foreground/15 p-16 text-center">
-              <div className="font-display text-2xl font-light mb-4">Aplicação recebida.</div>
-              <p className="text-muted-foreground text-sm leading-relaxed max-w-sm mx-auto">
-                Sua candidatura está em análise. Caso aprovada, retornaremos em até 72 horas.
-              </p>
-            </div>
-          ) : (
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                setSent(true);
-              }}
-              className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-10"
+          <div className="border border-foreground/15 p-12 md:p-16">
+            <div className="text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-6">Diagnóstico Estratégico Privado</div>
+            <h3 className="font-display text-[clamp(1.5rem,2.4vw,2rem)] font-light leading-[1.2] mb-8">
+              Acesse o formulário de aplicação.
+            </h3>
+            <p className="text-muted-foreground text-sm leading-relaxed max-w-md mb-12 font-light">
+              Responda às perguntas com precisão. Cada aplicação é avaliada individualmente pela
+              equipe estratégica da Valora Company.
+            </p>
+            <a
+              href="https://forms.gle/vu9oxmX65uLGqhMs5"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative inline-flex items-center gap-4 px-10 py-5 border border-foreground/25 hover:border-foreground/80 transition-all duration-700 overflow-hidden"
             >
-              {fields.map((f) => (
-                <label key={f.name} className="block">
-                  <span className="block text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-3">
-                    {f.label}
-                  </span>
-                  <input
-                    required
-                    type={f.type}
-                    name={f.name}
-                    className="w-full bg-transparent border-b border-foreground/20 focus:border-foreground py-3 text-[15px] font-light text-foreground outline-none transition-colors duration-500 placeholder:text-muted-foreground/40"
-                  />
-                </label>
-              ))}
-              <div className="md:col-span-2 mt-6">
-                <button
-                  type="submit"
-                  className="group relative inline-flex items-center gap-4 px-10 py-5 border border-foreground/25 hover:border-foreground/80 transition-all duration-700 overflow-hidden"
-                >
-                  <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]" />
-                  <span className="relative text-[11px] tracking-[0.3em] uppercase group-hover:text-background transition-colors duration-700">
-                    Aplicar Para Diagnóstico
-                  </span>
-                  <span className="relative group-hover:text-background transition-colors duration-700">→</span>
-                </button>
-              </div>
-            </form>
-          )}
+              <span className="absolute inset-0 bg-foreground translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]" />
+              <span className="relative text-[11px] tracking-[0.3em] uppercase group-hover:text-background transition-colors duration-700">
+                Aplicar Para Diagnóstico
+              </span>
+              <span className="relative group-hover:text-background transition-colors duration-700">→</span>
+            </a>
+          </div>
         </Reveal>
       </div>
     </section>
