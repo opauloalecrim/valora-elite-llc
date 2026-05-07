@@ -1,19 +1,6 @@
-import { useState } from "react";
 import { Reveal } from "./Reveal";
 
-const fields = [
-  { name: "name", label: "Nome", type: "text" },
-  { name: "firm", label: "Nome do Escritório", type: "text" },
-  { name: "area", label: "Área de Atuação", type: "text" },
-  { name: "instagram", label: "Instagram", type: "text" },
-  { name: "website", label: "Website", type: "url" },
-  { name: "whatsapp", label: "WhatsApp", type: "tel" },
-  { name: "revenue", label: "Faixa de Faturamento", type: "text" },
-  { name: "goal", label: "Objetivo Principal", type: "text" },
-];
-
 export function Diagnostic() {
-  const [sent, setSent] = useState(false);
   return (
     <section id="diagnostic" className="relative py-40 md:py-56 px-6 md:px-14 grain border-t border-foreground/10">
       <div className="max-w-6xl mx-auto grid md:grid-cols-12 gap-16">
